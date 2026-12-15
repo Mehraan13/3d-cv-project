@@ -1,0 +1,3 @@
+26 distinct people, no 3D ground truth, and identity is measured against a single frontal photo, so side-view scores cannot separate a poor reconstruction from a recogniser that weakens at large angles.
+
+Link to the test set: https://drive.google.com/drive/folders/1OXmfpb5wBOkcp5U-Qw0ZnGfZjKuwNUa_?usp=sharing
